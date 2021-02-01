@@ -1,1 +1,1 @@
-Welcome to the COMP472_A1 wiki!
+# Welcome to the COMP472_A1 wiki!
